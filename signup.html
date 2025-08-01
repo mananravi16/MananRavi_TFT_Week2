@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practisepedia</title>
+    <style>
+        table{
+            background-color: black;
+            color: white;
+        }
+    </style>
+</head>
+<body style="background-color: gray;">
+    <div  style="background-color:azure;justify-content:space-between;display:flex;padding: 0.5em;">
+    <nav>
+        <a href="#"> Main</a>
+        <a href="#"> Talk</a>
+    </nav>
+    <nav>
+        <ul style="list-style: none;">        
+        <li><a href="login.html">Login</a></li>
+        <li><a href="signup.html">Sign up</a></li>
+        <li><a href="about.html">About</a></li>      
+    </ul>
+    </nav>
+    
+    </div>
+
+    <marquee><header style="display: flex; background-color: black;color:aliceblue;justify-content: center;font-size:3em;align-items: center;">Welcome to Practisepedia</header></marquee>
+    <figure style="padding:0%;margin:0;">
+        <img width="100%"
+        src="sports.jpeg"
+        />
+        <figcaption style="text-align: center; background-color: blue;font-weight: bold;color:white">Sports</figcaption>                
+    </figure>
+    <form>
+        <table border="2px" align="center" cellspacing="5" cellmargin="2">
+            <thead>
+                <tr><th colspan="2">Signup Form</th></tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>First Name:</td>
+                    <td><input type="text" required>
+                </tr>
+                <tr>
+                    <td>Last Name:</td>
+                    <td><input type="text" required>
+                </tr>
+                <tr>
+                    <td>Email:</td>
+                    <td><input type="email" required>
+                </tr>
+                <tr>
+                    <td>Mobile:</td>
+                    <td><input type="tel" placeholder="91-8797854548" pattern="[0-9]{2}-[0-9]{10}">
+                </tr>
+                <tr>
+                    <td>Password:</td>
+                    <td><input type="password" minlength="6" maxlength="15" required title="Minimum 6 characters">
+                </tr>
+                <tr>
+                    <td>Gender</td>
+                    <td><input type="radio" name="gender">Male
+                    <input type="radio" name="gender">Female</td>
+                </tr>
+                <tr>
+                    <td>Hobbies</td>
+                    <td><input type="checkbox">Cricket<input type="checkbox">Badminton<input type="checkbox">Tennis
+                </tr>
+                <tr>
+                    <td>Best Skill</td>
+                    <td><input type="text" list="skills">
+                        <datalist id="skills">
+                            <option value="Running"></option>
+                            <option value="Dodging"></option>
+                            <option value="Tricks"></option>                         
+                        </datalist>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Select one game:</td>
+                    <td><select>
+                        <option value="">Select one sport</option>
+                        <option value="Football">Football</option>
+                        <option value="Chess">Chess</option>
+                        <option value="Carrom">Carrom</option>
+                        <option value="Cricket">Cricket</option>
+                        
+                    </select></td>
+                </tr>
+
+                
+                <tr>
+                    <td colspan="2" align="center"><input type="submit"></td>
+                </tr>
+            </tbody>
+        </table>
+    </form>
+
+            
+    <footer style="text-align: center; background-color:darkgrey;">&copy developed for practise purpose</footer>
+</body>
+</html>
